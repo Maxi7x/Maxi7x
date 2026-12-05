@@ -63,10 +63,12 @@ Away from networking, I enjoy experimenting with gameplay ideas and creating cus
 ### 06 / The roast report
 
 <p align="center">
-  <a href="https://github.com/Maxi7x?tab=repositories"><img src="https://raw.githubusercontent.com/Maxi7x/Maxi7x/output/roast-report.svg" width="100%" alt="Public project language breakdown and recent weekly contribution activity" /></a>
+  <a href="https://github.com/Maxi7x?tab=repositories">
+    <img src="https://raw.githubusercontent.com/Maxi7x/Maxi7x/refs/heads/output/roast-report.svg?v=4" width="100%" alt="The Roast Report" />
+  </a>
 </p>
 
-<sub>Language mix reflects detected code bytes in original public repositories, not skill level. Activity reflects contributions visible to the workflow.</sub>
+<sub>Language mix reflects public project languages, not skill level.</sub>
 
 ### 07 / Contributions
 
