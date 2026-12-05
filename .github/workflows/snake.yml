@@ -1,31 +1,38 @@
-name: Generate snake animation
-
+name: Midnight Cafe - Profile Assets
 on:
-  schedule: # execute every 12 hours
-    - cron: "0 */12 * * *"
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
   push:
-    branches:
-      - main
-
+    paths:
+      - '.github/workflows/snake.yml'
+      - 'assets/generate_stats.py'
+permissions:
+  contents: write
+concurrency:
+  group: midnight-cafe-assets
+  cancel-in-progress: false
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
     steps:
-      - name: generate snake.svg
-        uses: Platane/snk/svg-only@v3
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
-
-      - name: push snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+          outputs: |
+            dist/coffee-snake.svg?palette=github-dark&color_snake=#E8C49B&color_dots=#211A17,#50382C,#79553D,#B1845D,#D5B18A
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate coffee statistics
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 assets/generate_stats.py
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
