@@ -2,7 +2,7 @@
 
 ### 01 / About
 
-I'm **Karim Maxi**, a Computer Science student at **Qena University**, interested in how networks connect, communicate and stay secure. My current focus is **Networking & Network Security**, particularly the **Fortinet ecosystem**. Beyond networking, I enjoy developing plugins for Counter-Strike 1.6.
+I'm **Karim Maxi**, a Computer Science student at **Qena University**, interested in how networks connect, communicate and stay secure. My current focus is **Networking & Network Security**, particularly the **Fortinet ecosystem**. Beyond networking, I enjoy Programming.
 
 ### 02 / Current focus
 
@@ -48,8 +48,6 @@ I'm **Karim Maxi**, a Computer Science student at **Qena University**, intereste
   <a href="https://www.microsoft.com/en-us/microsoft-365/powerpoint"><img src="./assets/powerpoint.svg" alt="PowerPoint" height="30" /></a>
 </p>
 
-I've also built a web project using JavaScript, HTML and CSS.
-
 ### 04 / After hours
 
 <p align="center"><img src="./assets/after-hours.svg" width="100%" alt="After hours: CS 1.6 plugin development, specialty coffee and jazz" /></p>
@@ -78,7 +76,7 @@ Away from networking, I enjoy experimenting with gameplay ideas and creating cus
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maxi-m7x/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34" /></a>
+  <a href="https://www.linkedin.com/in/kmaxi7net/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34" /></a>
   <a href="mailto:maxiprok7@gmail.com"><img src="./assets/email.svg" alt="Email" height="34" /></a>
   <a href="https://www.instagram.com/k.maxi_/"><img src="./assets/instagram.svg" alt="Instagram" height="34" /></a>
 </p>
