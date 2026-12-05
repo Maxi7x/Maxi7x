@@ -1,4 +1,6 @@
+
 name: Midnight Cafe - Profile Assets
+
 on:
   schedule:
     - cron: '17 3 * * *'
@@ -6,17 +8,21 @@ on:
   push:
     paths:
       - '.github/workflows/snake.yml'
-      - 'assets/generate_stats.py'
+      - 'assets/generate_roast_report.py'
+
 permissions:
   contents: write
+
 concurrency:
   group: midnight-cafe-assets
   cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -24,11 +30,13 @@ jobs:
             dist/coffee-snake.svg?palette=github-dark&color_snake=#E8C49B&color_dots=#211A17,#50382C,#79553D,#B1845D,#D5B18A
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Generate coffee statistics
+
+      - name: Generate the roast report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
-        run: python3 assets/generate_stats.py
+        run: python3 assets/generate_roast_report.py
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
